@@ -52,3 +52,4 @@ theorem OMA.solution : OMA.R_Erdos142_erdos_142_variants_lower_R2_H1_R1_H2_R2_H1
   calc (N : ℝ) * Real.exp (-4 * Real.sqrt (Real.log (N : ℝ))) ≤ (rothNumberNat N : ℝ) :=
         Behrend.roth_lower_bound
     _ ≤ (Erdos142.r 3 N : ℝ) := by exact_mod_cast OMA.Helpers.e142_rothNumberNat_le_r3 N
+-- Re-run after the statement or reduction merged upstream.
