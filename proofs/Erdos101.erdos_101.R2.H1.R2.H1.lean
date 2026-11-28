@@ -174,3 +174,4 @@ theorem OMA.solution : OMA.R_Erdos101_erdos_101_R2_H1_R2.H1 := by
   refine ⟨3 * δ / 32, by positivity, 0, ?_⟩
   intro S _ _ hlines
   exact OMA.Helpers.e101rb_main S δ hlines
+-- Re-run after the statement or reduction merged upstream.
