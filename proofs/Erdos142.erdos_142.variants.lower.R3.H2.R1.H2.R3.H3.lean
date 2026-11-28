@@ -44,3 +44,4 @@ theorem OMA.solution : OMA.R_Erdos142_erdos_142_variants_lower_R3_H2_R1_H2_R3.H3
     have hle : x ^ β ≤ X ^ β := Real.rpow_le_rpow (by linarith) h.le hβ0.le
     have : A * x ^ β ≤ A * X ^ β := mul_le_mul_of_nonneg_left hle hA.le
     linarith
+-- Re-run after the statement or reduction merged upstream.
