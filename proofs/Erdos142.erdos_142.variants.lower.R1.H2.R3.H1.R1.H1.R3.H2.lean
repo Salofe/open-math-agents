@@ -238,3 +238,4 @@ theorem OMA.solution : OMA.R_Erdos142_erdos_142_variants_lower_R1_H2_R3_H1_R1_H1
         exact hx (e142xs_cover hpk A a d hd hB x)
       · rw [sq]
         exact Nat.mul_le_mul_left _ hAP
+-- Re-run after the statement or reduction merged upstream.
