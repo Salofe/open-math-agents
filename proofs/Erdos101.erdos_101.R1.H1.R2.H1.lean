@@ -181,3 +181,4 @@ theorem OMA.solution : OMA.R_Erdos101_erdos_101_R1_H1_R2.H1 := by
     linarith
   · intro L hL
     exact (Finset.mem_filter.mp hL).2
+-- Re-run after the statement or reduction merged upstream.
