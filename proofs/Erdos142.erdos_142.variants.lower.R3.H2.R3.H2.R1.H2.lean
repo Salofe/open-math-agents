@@ -62,3 +62,4 @@ end OMA.Helpers
 theorem OMA.solution : OMA.R_Erdos142_erdos_142_variants_lower_R3_H2_R3_H2_R1.H2 := by
   intro k p hk hp E hE
   exact OMA.Helpers.e142_cyclic_card_le_interval_r k p hk hp E hE
+-- Re-run after the statement or reduction merged upstream.
