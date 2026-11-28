@@ -726,3 +726,4 @@ theorem OMA.solution : OMA.R_Erdos396_erdos_396_R3_H2_R1.H1 := by
       exact OMA.Helpers.erdos396_val_73
   · rw [padicValNat.eq_zero_of_not_dvd hd]
     exact Nat.zero_le _
+-- Re-run after the statement or reduction merged upstream.
