@@ -165,3 +165,4 @@ theorem OMA.solution : OMA.R_Erdos142_erdos_142_variants_lower_R2_H1_R1_H2_R2_H1
   · omega
   · calc 4 * L < r 4 L ^ 2 := hsq
       _ ≤ (X ∪ Y.image (fun y => 3 * L + y)).card ^ 2 := Nat.pow_le_pow_left (by omega) 2
+-- Re-run after the statement or reduction merged upstream.
