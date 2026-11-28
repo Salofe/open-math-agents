@@ -100,3 +100,4 @@ theorem OMA.solution :
     _ = N*(9*a*N) := by ring
     _ ≤ N*((9 * 3^64) * (rothNumberNat N)^2) := Nat.mul_le_mul_left _ h1
     _ = (9 * 3^64) * N * (rothNumberNat N)^2 := by ring
+-- Re-run after the statement or reduction merged upstream.
