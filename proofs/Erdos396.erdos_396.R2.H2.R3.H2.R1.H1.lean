@@ -38,3 +38,4 @@ end OMA.Helpers
 theorem OMA.solution : OMA.R_Erdos396_erdos_396_R2_H2_R3_H2_R1.H1 := by
   intro p i n hp hi hin hd
   exact OMA.Helpers.e396pf_jump_iff p i n hp.pos hi hin hd
+-- Re-run after the statement or reduction merged upstream.
