@@ -129,3 +129,4 @@ end OMA.Helpers
 theorem OMA.solution : OMA.R_Erdos142_erdos_142_variants_lower_R1_H2_R1_H1_R1_H1_R2.H2 := by
   intro N q S hN _ hS h
   exact OMA.Helpers.e142_shift_cover N q S hN hS h
+-- Re-run after the statement or reduction merged upstream.
