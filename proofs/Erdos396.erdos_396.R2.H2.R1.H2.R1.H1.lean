@@ -40,3 +40,4 @@ end OMA.Helpers
 
 theorem OMA.solution : OMA.R_Erdos396_erdos_396_R2_H2_R1_H2_R1.H1 :=
   fun p i n hi hin hd => OMA.Helpers.e396pe_digit_iff p i n hi hin hd
+-- Re-run after the statement or reduction merged upstream.
