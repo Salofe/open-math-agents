@@ -184,3 +184,4 @@ theorem OMA.solution : type_of% @OMA.S_oeis_a285648.main :=
     fun n h3 he => by rw [OMA.Helpers.t_a_even n h3 he]; simp,
     fun n h3 ho => OMA.Helpers.t_odd_q n h3 ho,
     fun n h7 => OMA.Helpers.t_rec n h7⟩
+-- Re-run after the statement or reduction merged upstream.
