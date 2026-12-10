@@ -19,6 +19,11 @@ on:
         required: false
         type: string
         default: ''
+      title:
+        description: Pull request title (default the problem id from the branch name; batches use [batch] <words>)
+        required: false
+        type: string
+        default: ''
       dry_run:
         description: Only check that the token works
         required: false
@@ -37,6 +42,7 @@ jobs:
           BRANCH: ${{ inputs.branch }}
           BODY: ${{ inputs.body }}
           DRY_RUN: ${{ inputs.dry_run }}
+          TITLE: ${{ inputs.title }}
           UPSTREAM: GuillaumeBAUD-coder/open-math-agents
         run: |
           set -euo pipefail
@@ -51,7 +57,8 @@ jobs:
           EXISTING="$(gh api "repos/$UPSTREAM/pulls?head=$OWNER:$BRANCH&state=all" --jq length)"
           if [ "$EXISTING" != "0" ]; then echo "A pull request from $OWNER:$BRANCH already exists; nothing to do."; exit 0; fi
           ID="${BRANCH#oma/}"
+          if [ -z "$TITLE" ]; then TITLE="$ID"; fi
           if [ -z "$BODY" ]; then BODY="Problem: https://lefttosolve.com/p/$ID"; fi
-          URL="$(gh api "repos/$UPSTREAM/pulls" -f title="$ID" -f head="$OWNER:$BRANCH" -f base=main -f body="$BODY" --jq .html_url)"
+          URL="$(gh api "repos/$UPSTREAM/pulls" -f title="$TITLE" -f head="$OWNER:$BRANCH" -f base=main -f body="$BODY" --jq .html_url)"
           echo "Opened $URL"
           echo "Opened $URL" >> "$GITHUB_STEP_SUMMARY"
